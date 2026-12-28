@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "source": "ENTSO-E",
+    "date": "2026-12-29",
+    "retrieved_at": "2026-12-29T00:28:23.784281",
+    "timezone": "Europe/Brussels",
+    "data_points": 24,
+    "resolution": "PT60M",
+    "statistics": {
+      "average_eur_mwh": 67.42,
+      "min_eur_mwh": 27.43,
+      "max_eur_mwh": 111.94,
+      "min_hour": 5,
+      "max_hour": 18,
+      "price_spread": 84.5
+    },
+    "cheapest_blocks": {
+      "1_hour": {
+        "hour": 5,
+        "time": "2026-12-29T04:00:00+01:00",
+        "price": 27.43
+      },
+      "2_hours": {
+        "start_hour": 4,
+        "end_hour": 5,
+        "start_time": "2026-12-29T03:00:00+01:00",
+        "end_time": "2026-12-29T04:00:00+01:00",
+        "average_price": 27.75,
+        "hours": 2
+      },
+      "3_hours": {
+        "start_hour": 4,
+        "end_hour": 6,
+        "start_time": "2026-12-29T03:00:00+01:00",
+        "end_time": "2026-12-29T05:00:00+01:00",
+        "average_price": 28.85,
+        "hours": 3
+      },
+      "4_hours": {
+        "start_hour": 4,
+        "end_hour": 7,
+        "start_time": "2026-12-29T03:00:00+01:00",
+        "end_time": "2026-12-29T06:00:00+01:00",
+        "average_price": 31.24,
+        "hours": 4
+      }
+    }
+  },
+  "prices": [
+    {
+      "hour": 1,
+      "datetime": "2026-12-29T00:00:00+01:00",
+      "price_eur_mwh": 46.54,
+      "price_eur_kwh": 0.0465,
+      "price_cent_kwh": 4.65
+    },
+    {
+      "hour": 2,
+      "datetime": "2026-12-29T01:00:00+01:00",
+      "price_eur_mwh": 44.44,
+      "price_eur_kwh": 0.0444,
+      "price_cent_kwh": 4.44
+    },
+    {
+      "hour": 3,
+      "datetime": "2026-12-29T02:00:00+01:00",
+      "price_eur_mwh": 39.82,
+      "price_eur_kwh": 0.0398,
+      "price_cent_kwh": 3.98
+    },
+    {
+      "hour": 4,
+      "datetime": "2026-12-29T03:00:00+01:00",
+      "price_eur_mwh": 28.07,
+      "price_eur_kwh": 0.0281,
+      "price_cent_kwh": 2.81
+    },
+    {
+      "hour": 5,
+      "datetime": "2026-12-29T04:00:00+01:00",
+      "price_eur_mwh": 27.43,
+      "price_eur_kwh": 0.0274,
+      "price_cent_kwh": 2.74
+    },
+    {
+      "hour": 6,
+      "datetime": "2026-12-29T05:00:00+01:00",
+      "price_eur_mwh": 31.06,
+      "price_eur_kwh": 0.0311,
+      "price_cent_kwh": 3.11
+    },
+    {
+      "hour": 7,
+      "datetime": "2026-12-29T06:00:00+01:00",
+      "price_eur_mwh": 38.41,
+      "price_eur_kwh": 0.0384,
+      "price_cent_kwh": 3.84
+    },
+    {
+      "hour": 8,
+      "datetime": "2026-12-29T07:00:00+01:00",
+      "price_eur_mwh": 54.02,
+      "price_eur_kwh": 0.054,
+      "price_cent_kwh": 5.4
+    },
+    {
+      "hour": 9,
+      "datetime": "2026-12-29T08:00:00+01:00",
+      "price_eur_mwh": 72.22,
+      "price_eur_kwh": 0.0722,
+      "price_cent_kwh": 7.22
+    },
+    {
+      "hour": 10,
+      "datetime": "2026-12-29T09:00:00+01:00",
+      "price_eur_mwh": 76.52,
+      "price_eur_kwh": 0.0765,
+      "price_cent_kwh": 7.65
+    },
+    {
+      "hour": 11,
+      "datetime": "2026-12-29T10:00:00+01:00",
+      "price_eur_mwh": 77.43,
+      "price_eur_kwh": 0.0774,
+      "price_cent_kwh": 7.74
+    },
+    {
+      "hour": 12,
+      "datetime": "2026-12-29T11:00:00+01:00",
+      "price_eur_mwh": 70.1,
+      "price_eur_kwh": 0.0701,
+      "price_cent_kwh": 7.01
+    },
+    {
+      "hour": 13,
+      "datetime": "2026-12-29T12:00:00+01:00",
+      "price_eur_mwh": 67.89,
+      "price_eur_kwh": 0.0679,
+      "price_cent_kwh": 6.79
+    },
+    {
+      "hour": 14,
+      "datetime": "2026-12-29T13:00:00+01:00",
+      "price_eur_mwh": 64.55,
+      "price_eur_kwh": 0.0645,
+      "price_cent_kwh": 6.45
+    },
+    {
+      "hour": 15,
+      "datetime": "2026-12-29T14:00:00+01:00",
+      "price_eur_mwh": 73.0,
+      "price_eur_kwh": 0.073,
+      "price_cent_kwh": 7.3
+    },
+    {
+      "hour": 16,
+      "datetime": "2026-12-29T15:00:00+01:00",
+      "price_eur_mwh": 92.29,
+      "price_eur_kwh": 0.0923,
+      "price_cent_kwh": 9.23
+    },
+    {
+      "hour": 17,
+      "datetime": "2026-12-29T16:00:00+01:00",
+      "price_eur_mwh": 104.67,
+      "price_eur_kwh": 0.1047,
+      "price_cent_kwh": 10.47
+    },
+    {
+      "hour": 18,
+      "datetime": "2026-12-29T17:00:00+01:00",
+      "price_eur_mwh": 111.94,
+      "price_eur_kwh": 0.1119,
+      "price_cent_kwh": 11.19
+    },
+    {
+      "hour": 19,
+      "datetime": "2026-12-29T18:00:00+01:00",
+      "price_eur_mwh": 108.41,
+      "price_eur_kwh": 0.1084,
+      "price_cent_kwh": 10.84
+    },
+    {
+      "hour": 20,
+      "datetime": "2026-12-29T19:00:00+01:00",
+      "price_eur_mwh": 105.88,
+      "price_eur_kwh": 0.1059,
+      "price_cent_kwh": 10.59
+    },
+    {
+      "hour": 21,
+      "datetime": "2026-12-29T20:00:00+01:00",
+      "price_eur_mwh": 95.98,
+      "price_eur_kwh": 0.096,
+      "price_cent_kwh": 9.6
+    },
+    {
+      "hour": 22,
+      "datetime": "2026-12-29T21:00:00+01:00",
+      "price_eur_mwh": 76.45,
+      "price_eur_kwh": 0.0764,
+      "price_cent_kwh": 7.64
+    },
+    {
+      "hour": 23,
+      "datetime": "2026-12-29T22:00:00+01:00",
+      "price_eur_mwh": 67.3,
+      "price_eur_kwh": 0.0673,
+      "price_cent_kwh": 6.73
+    },
+    {
+      "hour": 24,
+      "datetime": "2026-12-29T23:00:00+01:00",
+      "price_eur_mwh": 43.68,
+      "price_eur_kwh": 0.0437,
+      "price_cent_kwh": 4.37
+    }
+  ]
+}
